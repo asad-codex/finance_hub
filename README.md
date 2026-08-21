@@ -1,4 +1,4 @@
-💰 Personal Finance Manager
+### 💰 Personal Finance Manager
 
 A command-line **Personal Finance Manager** built in Python, using **Object-Oriented Programming (OOP)** principles and a **MySQL** database for persistent storage. The application allows users to register, log in, track their income and expenses, view analytics, visualize spending patterns, and export their transaction history to CSV.
 
