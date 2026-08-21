@@ -52,7 +52,7 @@ personal-finance-manager/
 ├── user.py                # User class — registration & login logic
 ├── transaction.py         # Transaction class — represents a single record
 ├── finance_manager.py      # FinanceManager class — handles DB operations for transactions
-├── requirements.txt         # Python dependencies
+├── database.py         # Connection - get connection with mysql
 └── README.md               # Project documentation
 ```
 
