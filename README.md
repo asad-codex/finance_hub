@@ -48,12 +48,12 @@ A command-line **Personal Finance Manager** built in Python, using **Object-Orie
 ```
 personal-finance-manager/
 │
-├── main.py               # Entry point — CLI menu and user interaction
+├── main.py                # Entry point — CLI menu and user interaction
 ├── user.py                # User class — registration & login logic
 ├── transaction.py         # Transaction class — represents a single record
-├── finance_manager.py      # FinanceManager class — handles DB operations for transactions
-├── database.py         # Connection - get connection with mysql
-└── README.md               # Project documentation
+├── finance_manager.py     # FinanceManager class — handles DB operations for transactions
+├── database.py            # Connection - get connection with mysql
+└── README.md              # Project documentation
 ```
 
 ---
